@@ -1,0 +1,1515 @@
+[
+  {
+    "_id": "1757688937040_lnjr6u",
+    "customerId": "test-cust",
+    "policyNumber": "PN001",
+    "status": "completed",
+    "createdAt": "2025-09-12T14:55:37.040Z",
+    "acceptedBy": "1757689166923_eajqci",
+    "events": [],
+    "acceptedAt": "2025-09-12T15:03:21.172Z",
+    "completedAt": "2025-09-12T17:09:30.138Z"
+  },
+  {
+    "_id": "1757689246697_auoj97",
+    "customerId": "1757689237755_rsz8lr",
+    "policyNumber": "dfgh",
+    "status": "completed",
+    "createdAt": "2025-09-12T15:00:46.697Z",
+    "acceptedBy": "1757689166923_eajqci",
+    "events": [],
+    "acceptedAt": "2025-09-12T15:01:00.253Z",
+    "completedAt": "2025-09-12T17:09:25.355Z"
+  },
+  {
+    "_id": "1757689440862_2qkqq1",
+    "customerId": "1757689432431_gs5ziy",
+    "policyNumber": "artitest",
+    "status": "completed",
+    "createdAt": "2025-09-12T15:04:00.862Z",
+    "acceptedBy": "1757689166923_eajqci",
+    "events": [],
+    "acceptedAt": "2025-09-12T15:04:18.014Z",
+    "completedAt": "2025-09-12T17:09:21.100Z"
+  },
+  {
+    "_id": "1757691027632_wehhsw",
+    "customerId": "1757691016503_dn0ij7",
+    "policyNumber": "test_insurance",
+    "status": "completed",
+    "createdAt": "2025-09-12T15:30:27.632Z",
+    "acceptedBy": "1757691051197_udio3n",
+    "events": [],
+    "acceptedAt": "2025-09-12T15:30:59.268Z",
+    "completedAt": "2025-09-12T17:09:16.536Z"
+  },
+  {
+    "_id": "1757696113359_h4ed9g",
+    "customerId": "1757696103025_wk584m",
+    "policyNumber": "test_insurance",
+    "status": "completed",
+    "createdAt": "2025-09-12T16:55:13.359Z",
+    "acceptedBy": "1757696133780_l43dnn",
+    "events": [],
+    "acceptedAt": "2025-09-12T16:55:42.149Z",
+    "completedAt": "2025-09-12T17:05:40.148Z"
+  },
+  {
+    "_id": "1757696748995_iozw80",
+    "customerId": "1757696103025_wk584m",
+    "policyNumber": "2",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:05:48.995Z",
+    "acceptedBy": "1757696133780_l43dnn",
+    "events": [],
+    "acceptedAt": "2025-09-12T17:05:51.159Z",
+    "completedAt": "2025-09-12T17:06:42.389Z"
+  },
+  {
+    "_id": "1757696812267_dnr33k",
+    "customerId": "1757696103025_wk584m",
+    "policyNumber": "34",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:06:52.267Z",
+    "acceptedBy": "1757696133780_l43dnn",
+    "events": [],
+    "acceptedAt": "2025-09-12T17:06:54.813Z",
+    "completedAt": "2025-09-12T17:07:07.915Z"
+  },
+  {
+    "_id": "1757696846244_s5y3ju",
+    "customerId": "1757696103025_wk584m",
+    "policyNumber": "56",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:07:26.245Z",
+    "acceptedBy": "1757696133780_l43dnn",
+    "events": [],
+    "acceptedAt": "2025-09-12T17:07:28.858Z",
+    "completedAt": "2025-09-12T17:08:43.470Z"
+  },
+  {
+    "_id": "1757696929542_safqr5",
+    "customerId": "1757696103025_wk584m",
+    "policyNumber": "thy",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:08:49.542Z",
+    "acceptedBy": "1757696133780_l43dnn",
+    "events": [],
+    "acceptedAt": "2025-09-12T17:08:52.010Z",
+    "completedAt": "2025-09-12T17:08:54.852Z"
+  },
+  {
+    "_id": "1757697014452_mg9weh",
+    "customerId": "1757696103025_wk584m",
+    "policyNumber": "123",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:10:14.452Z",
+    "acceptedBy": "1757696133780_l43dnn",
+    "events": [],
+    "acceptedAt": "2025-09-12T17:10:17.049Z",
+    "completedAt": "2025-09-12T17:10:52.567Z"
+  },
+  {
+    "_id": "1757697272401_phwnb3",
+    "customerId": "debug-cust",
+    "policyNumber": "PTEST",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:14:32.401Z",
+    "acceptedBy": "1757696133780_l43dnn",
+    "events": [],
+    "acceptedAt": "2025-09-12T17:15:35.300Z",
+    "joined": {
+      "customer": false,
+      "doctor": true
+    },
+    "completedAt": "2025-09-12T17:15:38.202Z",
+    "transcript": [
+      {
+        "t": 1757697338202,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ]
+  },
+  {
+    "_id": "1757697302296_1rh96z",
+    "customerId": "debug-cust",
+    "policyNumber": "PTEST",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:15:02.296Z",
+    "acceptedBy": "1757696133780_l43dnn",
+    "events": [],
+    "joined": {
+      "customer": false,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757697302315,
+        "speaker": "customer",
+        "text": "hello world",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697332986,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-12T17:15:25.882Z",
+    "completedAt": "2025-09-12T17:15:32.986Z"
+  },
+  {
+    "_id": "1757697345071_s2r4mk",
+    "customerId": "1757696103025_wk584m",
+    "policyNumber": "test",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:15:45.071Z",
+    "acceptedBy": "1757696133780_l43dnn",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757697396298,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-12T17:15:47.440Z",
+    "completedAt": "2025-09-12T17:16:36.298Z"
+  },
+  {
+    "_id": "1757697427383_f4vyci",
+    "customerId": "1757697419453_yhnom5",
+    "policyNumber": "test1",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:17:07.383Z",
+    "acceptedBy": "1757696103025_wk584m",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757697465824,
+        "speaker": "customer",
+        "text": "hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697470513,
+        "speaker": "customer",
+        "text": "hello my name is Aarti",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697475312,
+        "speaker": "customer",
+        "text": "hello I am doctor",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697483233,
+        "speaker": "customer",
+        "text": "hello I am doctor",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697490456,
+        "speaker": "customer",
+        "text": "hello I am doctor",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697534886,
+        "speaker": "customer",
+        "text": "hello I am Dr",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697542373,
+        "speaker": "customer",
+        "text": "my name is Aarti",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697671886,
+        "speaker": "customer",
+        "text": "Kuchh video type karna chahie",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697688880,
+        "speaker": "customer",
+        "text": "to Fir Arjun doctor Karega",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697749824,
+        "speaker": "customer",
+        "text": "is doctor speaking",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697755381,
+        "speaker": "customer",
+        "text": "hello hello customer speaking",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697763275,
+        "speaker": "customer",
+        "text": "hello hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697787165,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-12T17:17:37.529Z",
+    "completedAt": "2025-09-12T17:23:07.165Z"
+  },
+  {
+    "_id": "1757697806559_if3o3h",
+    "customerId": "1757697419453_yhnom5",
+    "policyNumber": "test_new",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:23:26.559Z",
+    "acceptedBy": "1757696103025_wk584m",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757697840497,
+        "speaker": "customer",
+        "text": "hello hello hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697855233,
+        "speaker": "customer",
+        "text": "hello hello doctor doctor",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757697931679,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-12T17:23:28.470Z",
+    "completedAt": "2025-09-12T17:25:31.679Z"
+  },
+  {
+    "_id": "1757698054802_4p0ht3",
+    "customerId": "1757697419453_yhnom5",
+    "policyNumber": "123",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:27:34.802Z",
+    "acceptedBy": "1757696103025_wk584m",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757698082802,
+        "speaker": "customer",
+        "text": "doctor hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698097709,
+        "speaker": "customer",
+        "text": "slow slow",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698115440,
+        "speaker": "customer",
+        "text": "hello hello hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698126160,
+        "speaker": "customer",
+        "text": "what is wrong what is wrong",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698129154,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-12T17:27:37.267Z",
+    "completedAt": "2025-09-12T17:28:49.154Z"
+  },
+  {
+    "_id": "1757698147915_qxngl7",
+    "customerId": "1757697419453_yhnom5",
+    "policyNumber": "123",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:29:07.915Z",
+    "acceptedBy": "1757696103025_wk584m",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757698171111,
+        "speaker": "customer",
+        "text": "hello doctor hello doctor",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698183994,
+        "speaker": "customer",
+        "text": "Hi customer hai customer",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698309705,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-12T17:29:10.286Z",
+    "completedAt": "2025-09-12T17:31:49.705Z"
+  },
+  {
+    "_id": "1757698331318_ac8qhh",
+    "customerId": "1757697419453_yhnom5",
+    "policyNumber": "123",
+    "status": "completed",
+    "createdAt": "2025-09-12T17:32:11.318Z",
+    "acceptedBy": "1757696103025_wk584m",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757698343263,
+        "speaker": "customer",
+        "text": "hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698380702,
+        "speaker": "customer",
+        "text": "is it working",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698384906,
+        "speaker": "customer",
+        "text": "is lifetime translate working",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698391791,
+        "speaker": "customer",
+        "text": "is it there is it happening",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698398827,
+        "speaker": "customer",
+        "text": "M I speaking",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698411126,
+        "speaker": "customer",
+        "text": "is it working",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698418528,
+        "speaker": "customer",
+        "text": "oh my God",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757698535102,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-12T17:32:14.278Z",
+    "completedAt": "2025-09-12T17:35:35.102Z"
+  },
+  {
+    "_id": "1757721015539_70p34o",
+    "customerId": "1757697419453_yhnom5",
+    "policyNumber": "1234",
+    "status": "completed",
+    "createdAt": "2025-09-12T23:50:15.539Z",
+    "acceptedBy": "1757696103025_wk584m",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757721047603,
+        "speaker": "customer",
+        "text": "hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721047899,
+        "speaker": "customer",
+        "text": "hello hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721048183,
+        "speaker": "customer",
+        "text": "hello hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721048484,
+        "speaker": "customer",
+        "text": "hello hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721049475,
+        "speaker": "customer",
+        "text": "hello hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721055877,
+        "speaker": "customer",
+        "text": "hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721056494,
+        "speaker": "customer",
+        "text": "hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721087636,
+        "speaker": "customer",
+        "text": "laptop",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721088043,
+        "speaker": "customer",
+        "text": "laptop screen",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721088240,
+        "speaker": "customer",
+        "text": "laptop screen",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721088647,
+        "speaker": "customer",
+        "text": "laptop",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721088661,
+        "speaker": "customer",
+        "text": "laptop screen",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721089052,
+        "speaker": "customer",
+        "text": "laptop",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721089439,
+        "speaker": "customer",
+        "text": "laptop screen is not",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721089470,
+        "speaker": "customer",
+        "text": "laptop",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721089640,
+        "speaker": "customer",
+        "text": "laptop screen is not",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721089842,
+        "speaker": "customer",
+        "text": "laptop",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721090788,
+        "speaker": "customer",
+        "text": "laptop screen",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721091936,
+        "speaker": "customer",
+        "text": "laptop screen",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721093503,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-12T23:50:18.050Z",
+    "completedAt": "2025-09-12T23:51:33.503Z"
+  },
+  {
+    "_id": "1757721256541_pmqqk6",
+    "customerId": "1757697419453_yhnom5",
+    "policyNumber": "123",
+    "status": "completed",
+    "createdAt": "2025-09-12T23:54:16.541Z",
+    "acceptedBy": "1757696103025_wk584m",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757721291101,
+        "speaker": "customer",
+        "text": "can you near me can you hear",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757721313293,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-12T23:54:18.537Z",
+    "completedAt": "2025-09-12T23:55:13.293Z"
+  },
+  {
+    "_id": "1757721937871_m4naav",
+    "customerId": "1757697419453_yhnom5",
+    "policyNumber": "asf",
+    "status": "completed",
+    "createdAt": "2025-09-13T00:05:37.871Z",
+    "acceptedBy": "1757696103025_wk584m",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757721948826,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-13T00:05:42.267Z",
+    "completedAt": "2025-09-13T00:05:48.826Z"
+  },
+  {
+    "_id": "1757723280390_ejaxdx",
+    "customerId": "1757697419453_yhnom5",
+    "policyNumber": "insurance_test",
+    "status": "completed",
+    "createdAt": "2025-09-13T00:28:00.390Z",
+    "acceptedBy": "1757696103025_wk584m",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757723293615,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-13T00:28:05.012Z",
+    "completedAt": "2025-09-13T00:28:13.615Z"
+  },
+  {
+    "_id": "1757723417983_ya1muh",
+    "customerId": "1757697419453_yhnom5",
+    "policyNumber": "test_health_insrance",
+    "status": "completed",
+    "createdAt": "2025-09-13T00:30:17.983Z",
+    "acceptedBy": "1757696103025_wk584m",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757723427843,
+        "speaker": "customer",
+        "text": "check check",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757723440081,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-13T00:30:20.121Z",
+    "completedAt": "2025-09-13T00:30:40.081Z"
+  },
+  {
+    "_id": "1757727864519_knz21g",
+    "customerId": "1757727854355_4du84g",
+    "policyNumber": "sxcvbn",
+    "status": "completed",
+    "createdAt": "2025-09-13T01:44:24.519Z",
+    "acceptedBy": "1757727835646_b2ikyl",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757727882736,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-13T01:44:26.553Z",
+    "completedAt": "2025-09-13T01:44:42.736Z"
+  },
+  {
+    "_id": "1757728479401_rkcsm0",
+    "customerId": "1757727854355_4du84g",
+    "policyNumber": "sxcvbn",
+    "status": "completed",
+    "createdAt": "2025-09-13T01:54:39.401Z",
+    "acceptedBy": null,
+    "events": [],
+    "joined": {
+      "customer": false,
+      "doctor": false
+    },
+    "transcript": [
+      {
+        "t": 1757728615221,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "completedAt": "2025-09-13T01:56:55.221Z"
+  },
+  {
+    "_id": "1757728620237_r2oefj",
+    "customerId": "1757727854355_4du84g",
+    "policyNumber": "sxcvbn",
+    "status": "completed",
+    "createdAt": "2025-09-13T01:57:00.237Z",
+    "acceptedBy": null,
+    "events": [],
+    "joined": {
+      "customer": false,
+      "doctor": false
+    },
+    "transcript": [
+      {
+        "t": 1757728623950,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "completedAt": "2025-09-13T01:57:03.950Z"
+  },
+  {
+    "_id": "1757728629359_xb7pb1",
+    "customerId": "1757727854355_4du84g",
+    "policyNumber": "sxcvbn",
+    "status": "completed",
+    "createdAt": "2025-09-13T01:57:09.359Z",
+    "acceptedBy": null,
+    "events": [],
+    "joined": {
+      "customer": false,
+      "doctor": false
+    },
+    "transcript": [
+      {
+        "t": 1757728756884,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "completedAt": "2025-09-13T01:59:16.884Z"
+  },
+  {
+    "_id": "1757728758812_tk78yz",
+    "customerId": "1757727854355_4du84g",
+    "policyNumber": "sxcvbn",
+    "status": "completed",
+    "createdAt": "2025-09-13T01:59:18.812Z",
+    "acceptedBy": "1757727835646_b2ikyl",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757728775441,
+        "speaker": "system",
+        "text": "Session completed"
+      },
+      {
+        "t": 1757728797137,
+        "speaker": "customer",
+        "text": "fal khana Jyada",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757728801252,
+        "speaker": "customer",
+        "text": "Mandi",
+        "lang": "en-IN"
+      }
+    ],
+    "acceptedAt": "2025-09-13T01:59:25.770Z",
+    "completedAt": "2025-09-13T01:59:35.441Z"
+  },
+  {
+    "_id": "1757728888651_p2li9f",
+    "customerId": "1757727854355_4du84g",
+    "policyNumber": "sxcvbn",
+    "status": "completed",
+    "createdAt": "2025-09-13T02:01:28.651Z",
+    "acceptedBy": "1757727835646_b2ikyl",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757728907900,
+        "speaker": "system",
+        "text": "Session completed"
+      },
+      {
+        "t": 1757728955764,
+        "speaker": "customer",
+        "text": "open AIM yaar Karega to Yahan per bhi Shuru hoga tab bus is page ko update karna aur yah life transportation karna reflection question yah karna hai main bhi yahan se and session kar sakti hun yah bhi kar sakta hai",
+        "lang": "en-IN"
+      }
+    ],
+    "acceptedAt": "2025-09-13T02:01:34.050Z",
+    "completedAt": "2025-09-13T02:01:47.900Z"
+  },
+  {
+    "_id": "1757729131196_d9deqf",
+    "customerId": "1757729095287_3g96bk",
+    "policyNumber": "1234567_test",
+    "status": "completed",
+    "createdAt": "2025-09-13T02:05:31.196Z",
+    "acceptedBy": null,
+    "events": [],
+    "joined": {
+      "customer": false,
+      "doctor": false
+    },
+    "transcript": [
+      {
+        "t": 1757729138001,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "completedAt": "2025-09-13T02:05:38.001Z"
+  },
+  {
+    "_id": "1757729141164_8vzeg9",
+    "customerId": "1757729095287_3g96bk",
+    "policyNumber": "1234567_test",
+    "status": "completed",
+    "createdAt": "2025-09-13T02:05:41.164Z",
+    "acceptedBy": "1757729128752_zirqok",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757729184981,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-13T02:05:43.392Z",
+    "completedAt": "2025-09-13T02:06:24.981Z"
+  },
+  {
+    "_id": "1757729530756_jsyhc3",
+    "customerId": "1757729095287_3g96bk",
+    "policyNumber": "1234567_test",
+    "status": "completed",
+    "createdAt": "2025-09-13T02:12:10.756Z",
+    "acceptedBy": "1757729128752_zirqok",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757730064864,
+        "speaker": "customer",
+        "text": "bhai",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757730542755,
+        "speaker": "customer",
+        "text": "hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757730592233,
+        "speaker": "customer",
+        "text": "hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757730600750,
+        "speaker": "customer",
+        "text": "I am a doctor",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757730686009,
+        "speaker": "customer",
+        "text": "are you there",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757730733987,
+        "speaker": "customer",
+        "text": "hello hello hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757730768264,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-13T02:12:12.747Z",
+    "completedAt": "2025-09-13T02:32:48.264Z"
+  },
+  {
+    "_id": "1757730796862_h1rzqg",
+    "customerId": "1757729095287_3g96bk",
+    "policyNumber": "1234567_test",
+    "status": "completed",
+    "createdAt": "2025-09-13T02:33:16.862Z",
+    "acceptedBy": "1757729128752_zirqok",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757730934318,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-13T02:33:19.305Z",
+    "completedAt": "2025-09-13T02:35:34.318Z"
+  },
+  {
+    "_id": "1757730940117_yr67h5",
+    "customerId": "1757729095287_3g96bk",
+    "policyNumber": "1234567_test",
+    "status": "completed",
+    "createdAt": "2025-09-13T02:35:40.117Z",
+    "acceptedBy": "1757729128752_zirqok",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757731757896,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "acceptedAt": "2025-09-13T02:35:42.053Z",
+    "completedAt": "2025-09-13T02:49:17.896Z"
+  },
+  {
+    "_id": "1757731705079_bslctg",
+    "customerId": "1757731675281_139b5o",
+    "policyNumber": "1234568_test",
+    "status": "completed",
+    "createdAt": "2025-09-13T02:48:25.079Z",
+    "acceptedBy": "1757731701426_jr6qy3",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757731727831,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757731735527,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757731738597,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T02:48:27.228Z",
+    "completedAt": "2025-09-13T02:48:58.597Z"
+  },
+  {
+    "_id": "1757736008391_yvjld7",
+    "customerId": "1757735960359_pw7whh",
+    "policyNumber": "1234658300348",
+    "status": "completed",
+    "createdAt": "2025-09-13T04:00:08.391Z",
+    "acceptedBy": "1757736004332_n6jrg5",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757736060310,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T04:00:12.265Z",
+    "completedAt": "2025-09-13T04:01:00.310Z"
+  },
+  {
+    "_id": "1757736092828_tpt4dp",
+    "customerId": "1757735960359_pw7whh",
+    "policyNumber": "1234658300348",
+    "status": "completed",
+    "createdAt": "2025-09-13T04:01:32.828Z",
+    "acceptedBy": "1757736004332_n6jrg5",
+    "events": [],
+    "joined": {
+      "customer": false,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757736121806,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "reflective questions",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757736374957,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "sentiment hai aur",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757736386436,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "I would say",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757736780170,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "thank you so much",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757736806514,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T04:01:36.089Z",
+    "completedAt": "2025-09-13T04:13:26.514Z"
+  },
+  {
+    "_id": "1757737738009_sh0853",
+    "customerId": "c100",
+    "policyNumber": "P900",
+    "status": "completed",
+    "createdAt": "2025-09-13T04:28:58.009Z",
+    "acceptedBy": "1757738520695_3rerkz",
+    "events": [],
+    "joined": {
+      "customer": false,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757738526302,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T04:42:04.050Z",
+    "completedAt": "2025-09-13T04:42:06.302Z"
+  },
+  {
+    "_id": "1757738040971_q3ejfh",
+    "customerId": "c100",
+    "policyNumber": "P900",
+    "status": "completed",
+    "createdAt": "2025-09-13T04:34:00.971Z",
+    "acceptedBy": "1757738520695_3rerkz",
+    "events": [],
+    "joined": {
+      "customer": false,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757738531327,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T04:42:08.707Z",
+    "completedAt": "2025-09-13T04:42:11.327Z"
+  },
+  {
+    "_id": "1757738535343_lerqoq",
+    "customerId": "1757738498781_bja82z",
+    "policyNumber": "123456778",
+    "status": "completed",
+    "createdAt": "2025-09-13T04:42:15.343Z",
+    "acceptedBy": "1757738520695_3rerkz",
+    "events": [
+      {
+        "t": 1757738561439,
+        "type": "suggestion.accept",
+        "id": "1757738556708_exwaa6"
+      },
+      {
+        "t": 1757738562582,
+        "type": "suggestion.accept",
+        "id": "1757738561446_m3xirl"
+      },
+      {
+        "t": 1757738593665,
+        "type": "suggestion.accept",
+        "id": "1757738562595_025j2p"
+      }
+    ],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757738600690,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T04:42:17.429Z",
+    "suggestions": [
+      {
+        "id": "1757738593670_ifvkk5",
+        "text": "Are you currently taking any prescribed medications? Please specify names and dosages.",
+        "type": "open",
+        "reason": "general",
+        "status": "proposed"
+      },
+      {
+        "id": "1757738593670_6ygxks",
+        "text": "Have you had any hospitalizations or surgeries in the past 5 years?",
+        "type": "binary",
+        "reason": "general",
+        "status": "proposed"
+      },
+      {
+        "id": "1757738593670_1lb9x5",
+        "text": "Do you have any current symptoms that are awaiting a doctor consultation?",
+        "type": "open",
+        "reason": "general",
+        "status": "proposed"
+      }
+    ],
+    "sentiment": "Neutral",
+    "completedAt": "2025-09-13T04:43:20.690Z"
+  },
+  {
+    "_id": "1757738624279_afqdty",
+    "customerId": "1757738498781_bja82z",
+    "policyNumber": "123456778",
+    "status": "completed",
+    "createdAt": "2025-09-13T04:43:44.279Z",
+    "acceptedBy": "1757738520695_3rerkz",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757739263942,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "and there is a QR code you can can you apply for your jobs and that apart",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757739268241,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "must stories more than more stuff that",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757739269884,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "we do",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757739272004,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "engineering things",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757739286591,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "to solve you and all the very very best you and super happy to see so many womens coming all over",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757739344614,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "everyone good morning",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757739560114,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "Buddha and Vikas you are all working and waiting",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757739614344,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T04:43:46.764Z",
+    "sentiment": "Neutral",
+    "completedAt": "2025-09-13T05:00:14.344Z"
+  },
+  {
+    "_id": "1757739620545_26rq0a",
+    "customerId": "1757738498781_bja82z",
+    "policyNumber": "123456778",
+    "status": "completed",
+    "createdAt": "2025-09-13T05:00:20.545Z",
+    "acceptedBy": "1757738520695_3rerkz",
+    "events": [
+      {
+        "t": 1757739660887,
+        "type": "suggestion.accept",
+        "id": "1757739658174_bkglyg"
+      }
+    ],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757739656699,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "and also",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757739659927,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "on internationally for the first time",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757739672406,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "what you say now is today's Polo is very bad improve the heart category with call practically any resist",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757739681353,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "or have a good be possible",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757740024987,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "hello",
+        "lang": "en-IN"
+      },
+      {
+        "t": 1757740078699,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T05:00:23.002Z",
+    "sentiment": "Neutral",
+    "suggestions": [
+      {
+        "id": "1757739660898_gphabr",
+        "text": "Are you currently taking any prescribed medications? Please specify names and dosages.",
+        "type": "open",
+        "reason": "general",
+        "status": "proposed"
+      },
+      {
+        "id": "1757739660898_udlm74",
+        "text": "Have you had any hospitalizations or surgeries in the past 5 years?",
+        "type": "binary",
+        "reason": "general",
+        "status": "proposed"
+      },
+      {
+        "id": "1757739660898_247xjf",
+        "text": "Do you have any current symptoms that are awaiting a doctor consultation?",
+        "type": "open",
+        "reason": "general",
+        "status": "proposed"
+      }
+    ],
+    "completedAt": "2025-09-13T05:07:58.699Z"
+  },
+  {
+    "_id": "1757740085977_v5creb",
+    "customerId": "1757738498781_bja82z",
+    "policyNumber": "123456778",
+    "status": "completed",
+    "createdAt": "2025-09-13T05:08:05.977Z",
+    "acceptedBy": "1757738520695_3rerkz",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757740095849,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T05:08:08.006Z",
+    "completedAt": "2025-09-13T05:08:15.849Z"
+  },
+  {
+    "_id": "1757740104457_7r1h0t",
+    "customerId": "1757738498781_bja82z",
+    "policyNumber": "123456778",
+    "status": "completed",
+    "createdAt": "2025-09-13T05:08:24.457Z",
+    "acceptedBy": "1757738520695_3rerkz",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757740148413,
+        "speaker": "system",
+        "text": "Session completed"
+      },
+      {
+        "t": 1757740158021,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T05:08:28.873Z",
+    "completedAt": "2025-09-13T05:09:18.021Z"
+  },
+  {
+    "_id": "1757740176536_41cwro",
+    "customerId": "1757738498781_bja82z",
+    "policyNumber": "123456778",
+    "status": "completed",
+    "createdAt": "2025-09-13T05:09:36.536Z",
+    "acceptedBy": "1757738520695_3rerkz",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757740195201,
+        "speaker": "system",
+        "text": "Session completed"
+      },
+      {
+        "t": 1757740204117,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T05:09:38.786Z",
+    "completedAt": "2025-09-13T05:10:04.117Z"
+  },
+  {
+    "_id": "1757740206943_ddz36s",
+    "customerId": "1757738498781_bja82z",
+    "policyNumber": "123456778",
+    "status": "completed",
+    "createdAt": "2025-09-13T05:10:06.943Z",
+    "acceptedBy": "1757738520695_3rerkz",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757740214667,
+        "speaker": "system",
+        "text": "Session completed"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T05:10:09.058Z",
+    "completedAt": "2025-09-13T05:10:14.667Z"
+  },
+  {
+    "_id": "1757740232916_vt9pjc",
+    "customerId": "1757738498781_bja82z",
+    "policyNumber": "123456778",
+    "status": "active",
+    "createdAt": "2025-09-13T05:10:32.916Z",
+    "acceptedBy": "1757738520695_3rerkz",
+    "events": [],
+    "joined": {
+      "customer": true,
+      "doctor": true
+    },
+    "transcript": [
+      {
+        "t": 1757740302774,
+        "speaker": "customer",
+        "speakerName": "Customer",
+        "text": "can really",
+        "lang": "en-IN"
+      }
+    ],
+    "partials": {},
+    "acceptedAt": "2025-09-13T05:10:35.286Z",
+    "suggestions": [
+      {
+        "id": "1757740241677_7gtmes",
+        "text": "Are you currently taking any prescribed medications? Please specify names and dosages.",
+        "type": "open",
+        "reason": "general",
+        "status": "proposed"
+      },
+      {
+        "id": "1757740241677_qpvmyg",
+        "text": "Have you had any hospitalizations or surgeries in the past 5 years?",
+        "type": "binary",
+        "reason": "general",
+        "status": "proposed"
+      },
+      {
+        "id": "1757740241677_oav4ug",
+        "text": "Do you have any current symptoms that are awaiting a doctor consultation?",
+        "type": "open",
+        "reason": "general",
+        "status": "proposed"
+      }
+    ],
+    "sentiment": "Neutral"
+  }
+]
