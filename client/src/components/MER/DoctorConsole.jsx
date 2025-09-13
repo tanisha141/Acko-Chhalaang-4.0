@@ -29,6 +29,7 @@ const DoctorConsole = () => {
   const transcriptPollRef = useRef(null);
   const [suggestions, setSuggestions] = useState([]);
   const [sentiment, setSentiment] = useState('Neutral');
+  const [isToggling, setIsToggling] = useState(false);
 
   const supported = typeof window !== 'undefined' && (
     (window.SpeechRecognition || window.webkitSpeechRecognition)
@@ -75,8 +76,7 @@ const DoctorConsole = () => {
           if (sessionId && line) {
             const speakerName = (typeof window !== 'undefined' && localStorage.getItem('ackoRole') === 'doctor') ? 'Doctor' : 'User';
             axios.post(`http://localhost:8080/sessions/${sessionId}/transcript`, { speaker: 'doctor', speakerName, text: line, lang: currentLangCode }).catch(()=>{});
-            // Optimistically show immediately
-            setFinalLines((prev) => [...prev, `${speakerName}: ${line}`]);
+            // Let server-side updates handle transcript display to avoid duplicates
           }
         } else {
           interim += txt;
@@ -101,10 +101,18 @@ const DoctorConsole = () => {
       // fail softly; keep controls usable
     };
     r.onend = () => {
-      recognitionRef.current = null;
-      setIsRecording(false);
-      // Auto-restart to keep transcription running during session
-      if (sessionId && !micMuted) setTimeout(() => startRecognition(), 300);
+      if (recognitionRef.current === r) {
+        recognitionRef.current = null;
+        setIsRecording(false);
+        // Only auto-restart if mic is still unmuted, session active, and not manually stopped
+        if (sessionId && !micMuted) {
+          setTimeout(() => {
+            if (sessionId && !micMuted && !recognitionRef.current) {
+              startRecognition();
+            }
+          }, 1000);
+        }
+      }
     };
     recognitionRef.current = r;
     r.start();
@@ -120,10 +128,14 @@ const DoctorConsole = () => {
   };
 
   useEffect(() => {
-    // Auto-start only when session ready, camera on, and mic unmuted
-    if (supported && sessionId && isCameraOn && !micMuted) startRecognition();
+    // Auto-start only when session is first established and mic is not muted
+    if (supported && sessionId && !micMuted && !recognitionRef.current) {
+      const timer = setTimeout(() => startRecognition(), 200);
+      return () => clearTimeout(timer);
+    }
+    // Don't automatically stop on state changes - let button handle it
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sessionId, language, isCameraOn, micMuted]);
+  }, [sessionId]);
 
   function detectLang(text) {
     // Count Devanagari code points (U+0900–U+097F) as Hindi signal
@@ -273,15 +285,40 @@ const DoctorConsole = () => {
     setVideoMuted((m) => !m);
   };
 
-  const toggleMic = () => {
+  const toggleMic = async () => {
+    if (isToggling) return; // Prevent rapid clicks
+    setIsToggling(true);
+    
     const next = !micMuted;
-    setMicMuted(next);
-    const s = mediaStreamRef.current;
-    if (s) s.getAudioTracks().forEach(t => (t.enabled = !next));
-    if (next) { // muted
-      stopRecognition();
-    } else {
-      startRecognition();
+    
+    try {
+      // If we don't have camera stream yet, request mic permission for transcription
+      if (!mediaStreamRef.current && !next) {
+        try {
+          const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          // We only need this for permission, can stop it immediately for transcription-only mode
+          stream.getTracks().forEach(t => t.stop());
+        } catch (e) {
+          console.warn('Microphone permission denied');
+          return;
+        }
+      }
+      
+      const s = mediaStreamRef.current;
+      if (s) s.getAudioTracks().forEach(t => (t.enabled = !next));
+      
+      // Update state and directly control recognition
+      setMicMuted(next);
+      
+      if (next) { // muting - stop recognition
+        stopRecognition();
+      } else { // unmuting - start recognition
+        if (sessionId) {
+          setTimeout(() => startRecognition(), 100);
+        }
+      }
+    } finally {
+      setTimeout(() => setIsToggling(false), 500); // Reset toggle flag after 500ms
     }
   };
 
@@ -304,10 +341,10 @@ const DoctorConsole = () => {
                 <button
                   className={`${styles.iconBtn} ${!micMuted ? styles.iconBtnActive : ''}`}
                   onClick={toggleMic}
-                  disabled={!isCameraOn}
-                  title={micMuted ? 'Unmute mic' : 'Mute mic'}
+                  disabled={isToggling}
+                  title={micMuted ? 'Enable transcription (unmute mic)' : 'Disable transcription (mute mic)'}
                 >
-                  {micMuted ? '🎤' : '🔇'}
+                  {isToggling ? '⏳' : (micMuted ? '🎤' : '🔇')}
                 </button>
                 <button
                   className={`${styles.iconBtn} ${!videoMuted ? styles.iconBtnActive : ''}`}
@@ -352,15 +389,37 @@ const DoctorConsole = () => {
             <div className={styles.panel}>
               <div className={styles.panelTitle} style={{ display: 'flex', alignItems: 'center' }}>
                 <span style={{ marginRight: 'auto' }}>Live Transcript</span>
+                <span style={{ 
+                  marginRight: '10px', 
+                  fontSize: '12px', 
+                  padding: '2px 8px', 
+                  borderRadius: '12px',
+                  backgroundColor: isRecording ? '#4CAF50' : '#f44336',
+                  color: 'white'
+                }}>
+                  {isRecording ? '🔴 Recording' : '⏹️ Stopped'}
+                </span>
                 <button className={styles.btn} onClick={endSession}>End Session</button>
               </div>
               <div className={styles.transcript} style={{ overflowY: 'auto' }}>
                 {finalLines.length === 0 && (
-                  <div>Transcripts will appear here…</div>
+                  <div>
+                    <p>Transcripts will appear here…</p>
+                    {!isRecording && (
+                      <p style={{ color: '#666', fontSize: '14px', marginTop: '10px' }}>
+                        💡 <strong>To start transcription:</strong> Click the microphone button (🎤) above to enable voice transcription. Camera is optional.
+                      </p>
+                    )}
+                  </div>
                 )}
                 {finalLines.map((line, idx) => (
                   <p key={idx} style={{ margin: '6px 0' }}>{line}</p>
                 ))}
+                {interimText && (
+                  <p style={{ margin: '6px 0', color: '#999', fontStyle: 'italic' }}>
+                    {interimText}...
+                  </p>
+                )}
               </div>
             </div>
           </div>

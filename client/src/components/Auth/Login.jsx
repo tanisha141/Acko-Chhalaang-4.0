@@ -28,7 +28,9 @@ const Login = () => {
                 history.push((data.user.role || role) === 'doctor' ? '/doctor' : '/customerhome');
             }
         } catch (err) {
-            setError("Email login failed");
+            console.error('Login error:', err);
+            const errorMsg = err.response?.data?.message || err.message || "Email login failed";
+            setError(errorMsg);
         } finally {
             setLoading(false);
         }
@@ -41,15 +43,28 @@ const Login = () => {
         if (!registerPassword || registerPassword.length < 6) { setError("Password must be 6+ chars"); return; }
         setLoading(true);
         try {
-            const { data } = await axios.post("http://localhost:8080/auth/register", { email, password: registerPassword, username: name, role });
+            console.log('Attempting registration with:', { email, username: name, role });
+            const response = await axios.post("http://localhost:8080/auth/register", { 
+                email, 
+                password: registerPassword, 
+                username: name, 
+                role 
+            });
+            console.log('Registration response:', response.data);
+            const data = response.data;
             if (data && data.user && data.token) {
                 localStorage.setItem("ackoToken", data.token);
                 localStorage.setItem("ackoUserId", data.user._id);
                 localStorage.setItem("ackoRole", data.user.role);
                 history.push((data.user.role) === 'doctor' ? '/doctor' : '/customerhome');
+            } else {
+                setError("Invalid response from server");
             }
         } catch (err) {
-            setError("Registration failed");
+            console.error('Registration error:', err);
+            console.error('Error response:', err.response);
+            const errorMsg = err.response?.data?.message || err.message || "Registration failed";
+            setError(errorMsg);
         } finally {
             setLoading(false);
         }
